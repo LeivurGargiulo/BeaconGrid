@@ -20,6 +20,9 @@ public final class Keys {
 			new KeyMapping("key.beacongrid.anchor_here", InputConstants.Type.KEYBOARD,
 					InputConstants.UNKNOWN.getValue(), CATEGORY));
 
+	private static final KeyMapping SETTINGS = KeyMappingHelper.registerKeyMapping(
+			new KeyMapping("key.beacongrid.settings", InputConstants.Type.KEYBOARD, InputConstants.KEY_K, CATEGORY));
+
 	private Keys() {
 	}
 
@@ -34,6 +37,10 @@ public final class Keys {
 			config.enabled = !config.enabled;
 			config.save();
 			message(mc, config.enabled ? "BeaconGrid on" : "BeaconGrid off");
+		}
+
+		while (SETTINGS.consumeClick()) {
+			xyz.w4ve.beacongrid.client.gui.SettingsScreen.open();
 		}
 
 		while (ANCHOR_HERE.consumeClick()) {

@@ -1,5 +1,6 @@
 {
 	"key.category.beacongrid.beacongrid": "BeaconGrid",
 	"key.beacongrid.toggle": "Toggle grid overlay",
+	"key.beacongrid.settings": "Open settings",
 	"key.beacongrid.anchor_here": "Put a beacon position at my feet"
 }

@@ -8,12 +8,25 @@ group = project.maven_group
 
 repositories {
 	mavenCentral()
+
+	// Mod Menu, compile only for the optional settings button.
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = "Modrinth"
+				url = "https://api.modrinth.com/maven"
+			}
+		}
+		filter { includeGroup "maven.modrinth" }
+	}
 }
 
 dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	compileOnly "maven.modrinth:modmenu:${project.modmenu_version}"
 
 	// The model package is plain Java with no Minecraft in it, so it is tested on its own.
 	testImplementation platform("org.junit:junit-bom:${project.junit_version}")

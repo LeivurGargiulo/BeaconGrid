@@ -9,16 +9,16 @@ the plane with no gaps and no overlap. Vanilla level 4 is `r = 50`, spacing 101.
 
 ## Use
 
-1. `/bg radius 50` sets the beacon radius (vanilla: 20, 30, 40, 50).
-2. Stand where one beacon goes and run `/bg anchor` (or bind **Put a beacon position at my feet**).
-   `/bg anchor <x> <z>` takes coordinates.
-3. Follow the markers. `J` toggles the overlay.
+Open the settings from Mod Menu, or press `K` in game. `J` toggles the overlay.
 
-To cover a known rectangle with the fewest beacons: `/bg area <x1> <z1> <x2> <z2>`. It centres the
-grid on the area and reports the beacon count.
+1. Set the **beacon radius** (vanilla: 20, 30, 40, 50). The spacing is shown next to it.
+2. Stand where one beacon goes and press **Beacon at my feet**, or type the X and Z.
+3. Follow the markers.
 
-Other commands: `/bg y <level|follow>`, `/bg range <cells>`, `/bg lines|markers|cell|hud|seethrough <true|false>`,
-`/bg on|off`. Everything is also in `config/beacongrid.json`.
+To cover a known rectangle with the fewest beacons, enter two corners and press **Cover this
+area**. It centres the grid on the area and shows the beacon count.
+
+Everything is also in `config/beacongrid.json`. Mod Menu is optional.
 
 ## Build
 
