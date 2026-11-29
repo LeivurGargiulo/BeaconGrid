@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "beacongrid",
+	"version": "${version}",
+	"name": "BeaconGrid",
+	"description": "A simple overlay that shows where to place beacons in an efficient grid, for any beacon radius.",
+	"authors": ["Leivur Gargiulo"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["xyz.w4ve.beacongrid.BeaconGridClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
