@@ -18,7 +18,7 @@ Open the settings from Mod Menu, or press `K` in game. `J` toggles the overlay.
 To cover a known rectangle with the fewest beacons, enter two corners and press **Cover this
 area**. It centres the grid on the area and shows the beacon count.
 
-Everything is also in `config/beacongrid.json`. Mod Menu is optional.
+The language (English or Spanish) is a button in the top right of the settings. Everything is also in `config/beacongrid.json`. Mod Menu is optional.
 
 ## Build
 

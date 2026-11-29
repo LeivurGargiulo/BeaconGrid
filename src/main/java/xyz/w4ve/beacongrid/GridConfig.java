@@ -17,6 +17,9 @@ public final class GridConfig {
 
 	public boolean enabled = true;
 
+	/** "en" or "es". */
+	public String language = "en";
+
 	/** Beacon reach in blocks. Vanilla is 20, 30, 40 or 50 for levels 1 to 4. */
 	public int radius = 50;
 	/** Position of any one beacon of the grid. Every other beacon is a multiple of the spacing away. */
@@ -24,7 +27,7 @@ public final class GridConfig {
 	public int anchorZ = 0;
 
 	/** Draw the grid plane at your feet, following you up and down. Off pins it at {@link #y}. */
-	public boolean followPlayerY = true;
+	public boolean followPlayerY = false;
 	public int y = 64;
 
 	/** How many cells around you are drawn, in each direction. */
@@ -93,6 +96,10 @@ public final class GridConfig {
 
 	/** Keeps a hand edited file from crashing the renderer. */
 	private void sanitise() {
+		if (!"es".equals(language)) {
+			language = "en";
+		}
+
 		radius = Math.clamp(radius, 1, Grid.MAX_RADIUS);
 		rangeCells = Math.clamp(rangeCells, 0, 16);
 		maxDistance = Math.clamp(maxDistance, 16, 4096);

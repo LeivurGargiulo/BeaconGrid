@@ -4,6 +4,7 @@ import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import xyz.w4ve.beacongrid.GridConfig;
+import xyz.w4ve.beacongrid.Lang;
 import xyz.w4ve.beacongrid.model.Grid;
 
 /** Three lines of text: the grid, where you are in it, and where the nearest beacon goes. */
@@ -31,9 +32,9 @@ public final class GridHud {
 		int edge = Math.min(grid.edgeDistance(x, grid.anchorX()), grid.edgeDistance(z, grid.anchorZ()));
 
 		String[] lines = {
-				"BeaconGrid  radius " + grid.radius() + "  spacing " + grid.spacing(),
-				"Cell " + cellX + ", " + cellZ + "  beacon at " + grid.beaconX(cellX) + ", " + grid.beaconZ(cellZ),
-				"Offset " + (x - grid.beaconX(cellX)) + ", " + (z - grid.beaconZ(cellZ)) + "  edge " + edge + " away"
+				Lang.t("hud_header", grid.radius(), grid.spacing()),
+				Lang.t("hud_cell", cellX, cellZ, grid.beaconX(cellX), grid.beaconZ(cellZ)),
+				Lang.t("hud_offset", x - grid.beaconX(cellX), z - grid.beaconZ(cellZ), edge)
 		};
 
 		int top = 4;

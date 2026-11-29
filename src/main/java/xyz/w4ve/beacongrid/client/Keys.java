@@ -9,6 +9,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import xyz.w4ve.beacongrid.BeaconGridClient;
 import xyz.w4ve.beacongrid.GridConfig;
+import xyz.w4ve.beacongrid.Lang;
 
 public final class Keys {
 	private static final KeyMapping.Category CATEGORY =
@@ -36,7 +37,7 @@ public final class Keys {
 		while (TOGGLE.consumeClick()) {
 			config.enabled = !config.enabled;
 			config.save();
-			message(mc, config.enabled ? "BeaconGrid on" : "BeaconGrid off");
+			message(mc, Lang.t(config.enabled ? "msg_on" : "msg_off"));
 		}
 
 		while (SETTINGS.consumeClick()) {
@@ -48,7 +49,7 @@ public final class Keys {
 				config.anchorX = mc.player.getBlockX();
 				config.anchorZ = mc.player.getBlockZ();
 				config.save();
-				message(mc, "Beacon position set at " + config.anchorX + ", " + config.anchorZ);
+				message(mc, Lang.t("msg_anchor", config.anchorX, config.anchorZ));
 			}
 		}
 	}
