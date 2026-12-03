@@ -1,5 +1,9 @@
 # BeaconGrid
 
+![BeaconGrid](docs/thumbnail.png)
+
+**Report issues to:** https://github.com/LeivurGargiulo/BeaconGrid/issues
+
 A small client-side overlay for planning beacon placement for Minecraft 26.3 (Fabric, Java 25).
 It draws a grid of beacon cells on the ground, marks where each beacon goes, and tints the cell
 you are standing in. The radius is configurable, so it works for non-vanilla ranges.

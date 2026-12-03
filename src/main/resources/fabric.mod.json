@@ -3,18 +3,30 @@
 	"id": "beacongrid",
 	"version": "${version}",
 	"name": "BeaconGrid",
-	"description": "A simple overlay that shows where to place beacons in an efficient grid, for any beacon radius.",
-	"authors": ["Leivur Gargiulo"],
+	"description": "A simple overlay that shows where to place beacons in an efficient grid, for any beacon radius.\n\nReport issues to: https://github.com/LeivurGargiulo/BeaconGrid/issues",
+	"authors": [
+		"LeivurGargiulo"
+	],
+	"contact": {
+		"homepage": "https://github.com/LeivurGargiulo/BeaconGrid",
+		"sources": "https://github.com/LeivurGargiulo/BeaconGrid",
+		"issues": "https://github.com/LeivurGargiulo/BeaconGrid/issues"
+	},
 	"license": "MIT",
 	"environment": "client",
 	"entrypoints": {
-		"client": ["xyz.w4ve.beacongrid.BeaconGridClient"],
-		"modmenu": ["xyz.w4ve.beacongrid.client.gui.ModMenuIntegration"]
+		"client": [
+			"xyz.w4ve.beacongrid.BeaconGridClient"
+		],
+		"modmenu": [
+			"xyz.w4ve.beacongrid.client.gui.ModMenuIntegration"
+		]
 	},
 	"depends": {
 		"fabricloader": ">=0.19.5",
 		"minecraft": "26.3",
 		"java": ">=25",
 		"fabric-api": "*"
-	}
+	},
+	"icon": "assets/beacongrid/icon.png"
 }
