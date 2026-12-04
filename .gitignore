@@ -47,3 +47,6 @@ backups-planes/
 # python
 
 __pycache__/
+
+# LeivurUI jar for compiling (copy it from the LeivurUI build, not committed)
+/libs/

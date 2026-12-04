@@ -28,6 +28,10 @@ dependencies {
 
 	compileOnly "maven.modrinth:modmenu:${project.modmenu_version}"
 
+	// LeivurUI: shared GUI library. Release jar in libs/ (see README); players install it as a mod.
+	compileOnly files("libs/leivurui-${project.leivurui_version}+${project.minecraft_version}.jar")
+	runtimeOnly files("libs/leivurui-${project.leivurui_version}+${project.minecraft_version}.jar")
+
 	// The model package is plain Java with no Minecraft in it, so it is tested on its own.
 	testImplementation platform("org.junit:junit-bom:${project.junit_version}")
 	testImplementation "org.junit.jupiter:junit-jupiter"

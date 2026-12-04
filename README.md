@@ -11,6 +11,8 @@ you are standing in. The radius is configurable, so it works for non-vanilla ran
 A beacon with radius `r` covers `2r + 1` blocks per axis, so beacons placed `2r + 1` apart tile
 the plane with no gaps and no overlap. Vanilla level 4 is `r = 50`, spacing 101.
 
+**Requires [LeivurUI](https://github.com/LeivurGargiulo/LeivurUI)** (shared GUI library) next to this mod in `mods/`. To build from source, put `leivurui-<version>+26.3.jar` (built from the LeivurUI repo) in `libs/`.
+
 ## Use
 
 Open the settings from Mod Menu, or press `K` in game. `J` toggles the overlay.
